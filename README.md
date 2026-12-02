@@ -10,13 +10,13 @@ ESP32-CAM → Wi-Fi → OpenAI GPT-4o → Text Description → OLED Display / I2
 
 2. Hardware Required
 
-ESP32-CAM with OV2640 camera
-OLED display (I2C)
-I2S audio module
-Audio amplifier and speaker
-Push button and 10kΩ resistor
-Buzzer
-100µF capacitor
+ESP32-CAM with OV2640 camera,
+OLED display (I2C),
+I2S audio module,
+Audio amplifier and speaker,
+Push button and 10kΩ resistor,
+Buzzer,
+100µF capacitor,
 Connecting wires and power supply
 
 3. Pin Connections
@@ -31,11 +31,11 @@ The description is displayed on the OLED screen. It can also be converted into s
 
 5. Applications
 
-AI image description
-Object and scene identification
-Smart monitoring
-Assistive technology
-AI and IoT education
+AI image description,
+Object and scene identification,
+Smart monitoring,
+Assistive technology,
+AI and IoT education,
 
 6. Final Output
 
