@@ -21,7 +21,46 @@ Connecting wires and power supply
 
 3. Pin Connections
 
-<img width="1002" height="659" alt="Screenshot 2026-12-02 at 2 37 48 PM" src="https://github.com/user-attachments/assets/27499b43-8e9e-4e4b-8df2-dedb43640c0a" />
+OLED Display
+
+| OLED Pin | ESP32-CAM Pin |
+|---|---|
+| SDA | GPIO 15 |
+| SCL | GPIO 14 |
+| VCC | 3.3V |
+| GND | GND |
+
+Capture Button
+
+| Button Pin | ESP32-CAM Pin |
+|---|---|
+| One terminal | GPIO 13 |
+| Other terminal | GND |
+
+Buzzer
+
+| Buzzer Pin | ESP32-CAM Pin |
+|---|---|
+| Positive (+) | GPIO 2 |
+| Negative (-) | GND |
+
+I2S Audio Module
+
+| Audio Module Pin | ESP32-CAM Pin |
+|---|---|
+| BCLK / SCK | I2S BCLK GPIO (as defined in code) |
+| LRC / WS | I2S WS GPIO (as defined in code) |
+| DIN | I2S DATA GPIO (as defined in code) |
+| VCC | As per module specification |
+| GND | GND |
+
+Audio Output
+
+| Connection | Description |
+|---|---|
+| I2S Module | Audio signal output |
+| Amplifier | Amplifies audio signal |
+| Speaker | Audio output |
 
 4. How the System Works
 
